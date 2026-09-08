@@ -1,0 +1,15 @@
+import java.util.Scanner;
+
+public class Hello {
+    public static void main(String[] args) {
+        Scanner in = new Scanner (System.in);
+        System.out.println("请输入您想查询的数字：");
+        int math = in.nextInt();
+        int count=0;
+        while(math !=0){
+            math=math/10;
+            count++;
+        }
+        System.out.print("是"+count+"位数字");
+    }
+}
